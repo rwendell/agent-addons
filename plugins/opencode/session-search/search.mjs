@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // OpenCode session search across devices. Prints one JSON report.
-//   node search.mjs "query" [--limit 10] [--device macchiato]
+//   node search.mjs "query" [--limit 10] [--device HOST]
 import { DatabaseSync } from "node:sqlite"
 import { spawn } from "node:child_process"
 import { existsSync } from "node:fs"
