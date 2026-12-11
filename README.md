@@ -44,8 +44,8 @@ variants are independent; there is no shared index or daemon.
 #### `session-search`
 
 Full-text search across OpenCode sessions on every machine registered with
-[`hc`](https://github.com/rwendell/herdr-core). It searches session titles, user
-prompts, and assistant replies, not just titles.
+`hc`. It searches session titles, user prompts, and assistant replies, not just
+titles.
 
 - `/search-sessions` or the **Search sessions** command palette entry.
 - Prompts for a query, then lists matches with device, project, date, and a
